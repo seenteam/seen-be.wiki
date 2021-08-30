@@ -1,4 +1,4 @@
-## List single users:
+## List single user:
 ### Input:
 ```
 {
