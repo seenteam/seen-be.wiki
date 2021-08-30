@@ -2,7 +2,7 @@
 ### Input:
 ```
 {
-  user(id: 3) {
+  user(id: 2) {
     id
     userName
     firstName
@@ -21,13 +21,13 @@
 {
   "data": {
     "user": {
-      "id": "3",
-      "userName": "rcasias",
-      "firstName": "Regina",
-      "lastName": "Casias",
-      "email": "r@email.com",
-      "phoneNumber": "123-123-1234",
-      "birthday": "2013-07-16T06:00:00Z",
+      "id": "2",
+      "userName": "username",
+      "firstName": "Zach",
+      "lastName": "Trokey",
+      "email": "email@email.com",
+      "phoneNumber": "456",
+      "birthday": "1990-12-12T00:00:00Z",
       "posts": [
         {
           "content": "Post!"
