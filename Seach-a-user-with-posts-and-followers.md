@@ -1,4 +1,4 @@
-## User with posts and followers:
+## Search a user with posts and followers:
 ### Input:
 ```
 {
