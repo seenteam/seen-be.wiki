@@ -2,7 +2,7 @@
 ### Input:
 ```
 {
-  following(id: 3){
+  userFollowing(id: 3){
     userName
     firstName
     lastName
