@@ -1,4 +1,4 @@
-## Search users that are following you:
+## Search users that you are following:
 ### Input:
 ```
 {
