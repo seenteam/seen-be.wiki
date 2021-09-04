@@ -2,7 +2,8 @@
 ### Input:
 ```
 {
-  usersFollowers(id: 5){
+  usersFollowers(id: 6){
+    id
     userName
     firstName
     lastName
@@ -15,6 +16,13 @@
   "data": {
     "usersFollowers": [
       {
+        "id": "3",
+        "userName": "username3",
+        "firstName": "Regina",
+        "lastName": "Casias"
+      },
+      {
+        "id": "5",
         "userName": "username2",
         "firstName": "Regina",
         "lastName": "Casias"
