@@ -1,4 +1,4 @@
-## Create Follower (Connection):
+## Create Connection (Follower)):
 ### Input:
 ```
 mutation {
