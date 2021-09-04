@@ -2,7 +2,8 @@
 ### Input:
 ```
 {
-  userFollowing(id: 3){
+  userFollowing(id: 5){
+    id
     userName
     firstName
     lastName
@@ -13,18 +14,9 @@
 ```
 {
   "data": {
-    "following": [
+    "userFollowing": [
       {
-        "userName": "myusername",
-        "firstName": "Bobby",
-        "lastName": "Shayan"
-      },
-      {
-        "userName": "username2",
-        "firstName": "Regina",
-        "lastName": "Casias"
-      },
-      {
+        "id": "6",
         "userName": "myusername",
         "firstName": "Bobby",
         "lastName": "Shayan"
