@@ -3,7 +3,8 @@
 ```
 mutation {
   deleteFollower(input: {
-    connectionId: 1
+    userId: 6
+    followerId: 3
   }) {
     message
   }
