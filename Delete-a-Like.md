@@ -3,11 +3,12 @@
 ```
 mutation {
   deleteLike(input: {
-    likeId: 1
+    userId: 6
+    postId: 3
   }) {
     message
   }
-}  
+}
 
 ```
 ### Result:
